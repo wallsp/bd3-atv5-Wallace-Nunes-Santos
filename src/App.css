@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #0f172a;
+  min-height: 100vh;
+  color: white;
+}
+
+.container {
+  width: 95%;
+  max-width: 1400px;
+  margin: 40px auto;
+}
+
+h1 {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 40px;
+  color: #38bdf8;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+
+/* FORMULÁRIO */
+
+.formulario {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 25px;
+  padding: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 50px;
+}
+
+.formulario input {
+  flex: 1 1 250px;
+  background: #0f172a;
+  border: 2px solid #334155;
+  color: white;
+  padding: 15px;
+  border-radius: 15px;
+  font-size: 15px;
+}
+
+.formulario input:focus {
+  outline: none;
+  border-color: #38bdf8;
+  box-shadow: 0 0 15px rgba(56, 189, 248, 0.5);
+}
+
+.formulario button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 15px;
+  background: #38bdf8;
+  color: #0f172a;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.formulario button:hover {
+  transform: scale(1.02);
+}
+
+/* LISTA */
+
+.lista h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #cbd5e1;
+}
+
+/* GRID */
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 25px;
+}
+
+/* CARD */
+
+.card {
+  background: linear-gradient(
+    145deg,
+    #1e293b,
+    #0f172a
+  );
+  border: 1px solid #334155;
+  border-radius: 25px;
+  padding: 25px;
+  transition: 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  background: rgba(56, 189, 248, 0.1);
+  border-radius: 50%;
+  top: -100px;
+  right: -100px;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  border-color: #38bdf8;
+}
+
+.card h3 {
+  color: #38bdf8;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.card p {
+  margin-bottom: 12px;
+  color: #cbd5e1;
+}
+
+.card strong {
+  color: white;
+}
+
+.btnExcluir {
+  width: 100%;
+  margin-top: 20px;
+  border: none;
+  padding: 12px;
+  border-radius: 12px;
+  background: #ef4444;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btnExcluir:hover {
+  background: #dc2626;
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  .formulario {
+    flex-direction: column;
+  }
+}
